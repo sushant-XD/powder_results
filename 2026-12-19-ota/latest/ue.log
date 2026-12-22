@@ -1,0 +1,104 @@
+=== 2026-12-19T06:56:22-07:00 start-cots-ue PLMN=00101 BAND=78 APN=srsapn ===
+Hit:1 http://repos.emulab.net/emulab/ubuntu noble InRelease
+Hit:2 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:3 http://us.archive.ubuntu.com/ubuntu noble InRelease
+Hit:4 http://us.archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:5 http://us.archive.ubuntu.com/ubuntu noble-backports InRelease
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+python3 is already the newest version (3.12.3-0ubuntu2.1).
+python3 set to manually installed.
+iproute2 is already the newest version (6.1.0-1ubuntu6.4).
+iproute2 set to manually installed.
+The following NEW packages will be installed:
+  libqmi-utils
+0 upgraded, 1 newly installed, 0 to remove and 160 not upgraded.
+Need to get 201 kB of archives.
+After this operation, 826 kB of additional disk space will be used.
+Get:1 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libqmi-utils amd64 1.35.2-0ubuntu2 [201 kB]
+Fetched 201 kB in 1s (372 kB/s)
+Selecting previously unselected package libqmi-utils.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 155265 files and directories currently installed.)
+Preparing to unpack .../libqmi-utils_1.35.2-0ubuntu2_amd64.deb ...
+Unpacking libqmi-utils (1.35.2-0ubuntu2) ...
+Setting up libqmi-utils (1.35.2-0ubuntu2) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+
+Running kernel seems to be up-to-date.
+
+The processor microcode seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ /etc/needrestart/restart.d/dbus.service
+ systemctl restart networkd-dispatcher.service
+ systemctl restart unattended-upgrades.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+AT=/dev/ttyUSB2 QMI=/dev/cdc-wdm0 WWAN=wwan0
+AT> ATE0
+
+OK
+
+AT> AT+CFUN=1
+
+OK
+
+AT> AT+QNWPREFCFG="mode_pref",NR5G
+
+OK
+
+AT> AT+QNWPREFCFG="nr5g_disable_mode",0
+
+OK
+
+AT> AT+QNWPREFCFG="nr5g_band",78
+
+OK
+
+AT> AT+CGDCONT=1,"IP","srsapn"
+
+OK
+
+AT> AT+COPS=1,2,"00101",12
+
+OK
+
+
++C5GREG: 0,5
+
+OK
+
+
+999990000000001
+
+OK
+
+
++QENG: "servingcell","NOCONN","NR5G-SA","TDD", 001,01,66C000,1,7,628992,78,3,-82,-11,15,1,-
+
+OK
+
+
++C5GREG: 0,5
+
+OK
+
++ ip link set wwan0 down
++ ip link set wwan0 up
++ qmicli -d /dev/cdc-wdm0 --wds-start-network=apn=srsapn,ip-type=4 --client-no-release-cid
+ error: couldn't create client for the 'wds' service: CID allocation failed in the CTL client: Transaction timed out
+
++ qmicli -d /dev/cdc-wdm0 --wds-get-current-settings
+ error: couldn't get current settings: QMI protocol error (15): 'OutOfCall'
+
+QMI did not report an IPv4 address; check APN/subscriber in Open5GS.
+COTS UE attach sequence finished.
+Logs: /tmp/cots-ue.log

@@ -1,0 +1,81 @@
+2026-12-19T13:40:54.640039 [GNB     ] [I] Built in Release mode using commit 4bf1543 on branch main
+2026-12-19T13:40:56.436353 [GNB     ] [W] DRM KMS polling is enabled, which may hinder performance. You can disable it using the "srsran_performance" script
+2026-12-19T13:41:37.623046 [RRC     ] [I] ue=0 c-rnti=0x4601: CCCH UL rrcSetupRequest
+2026-12-19T13:41:37.623347 [RRC     ] [I] ue=0 c-rnti=0x4601: CCCH DL rrcSetup
+2026-12-19T13:41:37.756290 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL rrcSetupComplete
+2026-12-19T13:41:37.765393 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL dlInformationTransfer
+2026-12-19T13:41:37.826258 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:41:37.829993 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL dlInformationTransfer
+2026-12-19T13:41:37.897180 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:41:37.905909 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL securityModeCommand
+2026-12-19T13:41:37.946239 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL securityModeComplete
+2026-12-19T13:41:37.946463 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL ueCapabilityEnquiry
+2026-12-19T13:41:38.041116 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ueCapabilityInformation
+2026-12-19T13:41:38.041277 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL dlInformationTransfer
+2026-12-19T13:41:38.146237 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:41:38.165192 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL dlInformationTransfer
+2026-12-19T13:41:38.216227 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:41:38.260951 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL rrcReconfiguration
+2026-12-19T13:41:38.341263 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL rrcReconfigurationComplete
+2026-12-19T13:41:58.204259 [MAC     ] [W] [  665.10] Skipped slot indication=665.15. Cause: DL task queue is full.
+2026-12-19T13:42:16.849793 [MAC     ] [W] [   482.1] Skipped slot indication=482.6. Cause: DL task queue is full.
+2026-12-19T13:42:16.850338 [MAC     ] [W] [   482.1] Skipped slot indication=482.7. Cause: DL task queue is full.
+2026-12-19T13:42:16.850828 [MAC     ] [W] [   482.1] Skipped slot indication=482.8. Cause: DL task queue is full.
+2026-12-19T13:42:44.184281 [MAC     ] [W] [  143.10] Skipped slot indication=143.15. Cause: DL task queue is full.
+2026-12-19T13:42:44.184801 [MAC     ] [W] [  143.10] Skipped slot indication=143.16. Cause: DL task queue is full.
+2026-12-19T13:44:44.005913 [MAC     ] [W] [  861.13] Skipped slot indication=861.18. Cause: DL task queue is full.
+2026-12-19T13:44:44.006406 [MAC     ] [W] [  861.13] Skipped slot indication=861.19. Cause: DL task queue is full.
+2026-12-19T13:44:44.006937 [MAC     ] [W] [  861.13] Skipped slot indication=862.0. Cause: DL task queue is full.
+2026-12-19T13:45:04.526628 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:45:04.571567 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL rrcReconfiguration
+2026-12-19T13:45:04.626902 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL rrcReconfigurationComplete
+2026-12-19T13:45:56.706544 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:45:56.715783 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL rrcReconfiguration
+2026-12-19T13:45:56.776649 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL rrcReconfigurationComplete
+2026-12-19T13:45:56.776761 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:46:30.446593 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:46:30.505956 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL rrcReconfiguration
+2026-12-19T13:46:30.567165 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL rrcReconfigurationComplete
+2026-12-19T13:47:12.702368 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:47:12.710282 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL rrcReconfiguration
+2026-12-19T13:47:12.767078 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL rrcReconfigurationComplete
+2026-12-19T13:47:12.767208 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:50:30.737931 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH UL ulInformationTransfer
+2026-12-19T13:50:30.749108 [RRC     ] [I] ue=0 c-rnti=0x4601: DCCH DL rrcRelease
+2026-12-19T13:50:42.120093 [CU-CP   ] [W] Handling N2 disconnection. Lost PLMNs: 00101
+2026-12-19T13:50:43.170592 [SCTP-GW ] [E] N2: Failed to connect to AMF on 10.53.1.2:38412. error="Connection refused" timeout=0ms
+2026-12-19T13:50:43.170612 [CU-CP   ] [E] Failed to establish N2 TNL connection to AMF on 10.53.1.2:38412.
+2026-12-19T13:50:44.170577 [SCTP-GW ] [E] N2: Failed to connect to AMF on 10.53.1.2:38412. error="Connection refused" timeout=0ms
+2026-12-19T13:50:44.170603 [CU-CP   ] [E] Failed to establish N2 TNL connection to AMF on 10.53.1.2:38412.
+2026-12-19T13:50:45.170448 [SCTP-GW ] [E] N2: Failed to connect to AMF on 10.53.1.2:38412. error="Connection refused" timeout=0ms
+2026-12-19T13:50:45.170470 [CU-CP   ] [E] Failed to establish N2 TNL connection to AMF on 10.53.1.2:38412.
+2026-12-19T13:50:46.170465 [SCTP-GW ] [E] N2: Failed to connect to AMF on 10.53.1.2:38412. error="Connection refused" timeout=0ms
+2026-12-19T13:50:46.170483 [CU-CP   ] [E] Failed to establish N2 TNL connection to AMF on 10.53.1.2:38412.
+2026-12-19T13:50:47.170492 [SCTP-GW ] [E] N2: Failed to connect to AMF on 10.53.1.2:38412. error="Connection refused" timeout=0ms
+2026-12-19T13:50:47.170520 [CU-CP   ] [E] Failed to establish N2 TNL connection to AMF on 10.53.1.2:38412.
+2026-12-19T13:50:48.182230 [MAC     ] [W] [   415.5] Skipped slot indication=415.10. Cause: DL task queue is full.
+2026-12-19T13:50:48.182769 [MAC     ] [W] [   415.5] Skipped slot indication=415.11. Cause: DL task queue is full.
+2026-12-19T13:50:48.183279 [MAC     ] [W] [   415.5] Skipped slot indication=415.12. Cause: DL task queue is full.
+2026-12-19T13:50:48.183811 [MAC     ] [W] [   415.5] Skipped slot indication=415.13. Cause: DL task queue is full.
+2026-12-19T13:50:48.184223 [MAC     ] [W] [   415.5] Skipped slot indication=415.14. Cause: DL task queue is full.
+2026-12-19T13:50:48.184765 [MAC     ] [W] [   415.5] Skipped slot indication=415.15. Cause: DL task queue is full.
+2026-12-19T13:50:48.185262 [MAC     ] [W] [   415.5] Skipped slot indication=415.16. Cause: DL task queue is full.
+2026-12-19T13:50:48.185305 [FAPI    ] [W] [  415.16] Sector#0: Real-time failure in FAPI: Received late DL_TTI.request from slot 415.5
+2026-12-19T13:50:48.185354 [FAPI    ] [W] [  415.16] Sector#0: Real-time failure in FAPI: Received late DL_TTI.request from slot 415.6
+2026-12-19T13:50:48.185389 [FAPI    ] [W] [  415.16] Sector#0: Real-time failure in FAPI: Received late UL_TTI.request from slot 415.7
+2026-12-19T13:50:55.504824 [MAC     ] [W] [  123.10] Skipped slot indication=123.15. Cause: DL task queue is full.
+2026-12-19T13:50:55.505241 [MAC     ] [W] [  123.10] Skipped slot indication=123.16. Cause: DL task queue is full.
+2026-12-19T13:56:36.325903 [RRC     ] [I] ue=1 c-rnti=0x4602: CCCH UL rrcSetupRequest
+2026-12-19T13:56:36.326112 [RRC     ] [I] ue=1 c-rnti=0x4602: CCCH DL rrcSetup
+2026-12-19T13:56:36.387020 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH UL rrcSetupComplete
+2026-12-19T13:56:36.389214 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH DL dlInformationTransfer
+2026-12-19T13:56:36.406898 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH UL ulInformationTransfer
+2026-12-19T13:56:36.411677 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH DL dlInformationTransfer
+2026-12-19T13:56:36.446860 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH UL ulInformationTransfer
+2026-12-19T13:56:36.451127 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH DL dlInformationTransfer
+2026-12-19T13:56:36.506861 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH UL ulInformationTransfer
+2026-12-19T13:56:36.509983 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH DL dlInformationTransfer
+2026-12-19T13:56:36.546867 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH UL ulInformationTransfer
+2026-12-19T13:56:36.555934 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH DL securityModeCommand
+2026-12-19T13:56:36.586879 [RRC     ] [I] ue=1 c-rnti=0x4602: DCCH UL securityModeComplete
+2026-12-19T13:5

@@ -1,0 +1,15 @@
+10.45.1.1 via 155.98.36.1 dev eno1 src 155.98.36.186 uid 55272 
+    cache 
+default via 155.98.36.1 dev eno1 proto dhcp src 155.98.36.186 metric 1024 
+155.98.32.70 via 155.98.36.1 dev eno1 proto dhcp src 155.98.36.186 metric 1024 
+155.98.36.0/22 dev eno1 proto kernel scope link src 155.98.36.186 metric 1024 
+155.98.36.1 dev eno1 proto dhcp scope link src 155.98.36.186 metric 1024 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+PING 10.45.1.1 (10.45.1.1) from 10.45.1.4 wwan0: 56(84) bytes of data.
+64 bytes from 10.45.1.1: icmp_seq=1 ttl=64 time=26.7 ms
+64 bytes from 10.45.1.1: icmp_seq=2 ttl=64 time=144 ms
+64 bytes from 10.45.1.1: icmp_seq=3 ttl=64 time=40.9 ms
+
+--- 10.45.1.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2005ms
+rtt min/avg/max/mdev = 26.713/70.472/143.826/52.190 ms

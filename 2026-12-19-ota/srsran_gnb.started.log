@@ -1,0 +1,5 @@
+Cell pci=1, bw=20 MHz, 1T1R, dl_arfcn=629334 (n78), dl_freq=3440.01 MHz, dl_ssb_arfcn=628992, ul_freq=3440.01 MHz
+
+N2: Connection to AMF on 10.53.1.2:38412 completed
+==== gNB started ===
+Type <h> to view help
