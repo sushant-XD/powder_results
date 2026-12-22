@@ -1,6 +1,6 @@
 # Swapped-path capture — sniffer ota-nuc1, UE ota-nuc2
 
-2026-12-19 after swapping roles. Cell n78 20 MHz TDD ARFCN 629334. gNB still `pc11-fort` / `ota-x310-1` (TX 31.5 / RX 37.5). Sniffer `rx_gain` 70. UE IMSI `999990000000001`, PDU **10.45.1.6**, RSRP about −82 dBm.
+Cell n78 20 MHz TDD ARFCN 629334. gNB at `pc11-fort` / `ota-x310-1` (TX 31.5 / RX 37.5). Sniffer `rx_gain` 70. UE IMSI `999990000000001`, RSRP about −82 dBm.
 
 ## Sniffer
 
@@ -12,9 +12,6 @@
 | `sniffer-1m.pcap` | MAC pcap for the 1 Mbps hold (376 KB) |
 | `sniffer-full.log` | docker logs with USB/ASN.1 noise stripped |
 
-Opposite-side sniffer: lots of DL-SCH, little/no UL-SCH. That is expected.
-
-## User plane (bind 10.45.1.6)
 
 | File | Result |
 |---|---|
